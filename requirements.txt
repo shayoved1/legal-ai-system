@@ -1,0 +1,39 @@
+# LegalAgent – Python dependencies
+# Install: pip install -r requirements.txt
+
+# --- PDF text extraction (digital) ---
+pdfplumber>=0.11
+pdfminer.six>=20221105
+
+# --- OCR (scanned PDFs) ---
+pytesseract>=0.3.10
+pdf2image>=1.16
+Pillow>=10.0
+easyocr>=1.7
+
+# --- LLM providers ---
+openai>=1.30
+anthropic>=0.25
+
+# --- Vector store & embeddings ---
+chromadb>=0.5
+chromadb-default-ef>=0.0.1
+
+# --- Data models ---
+pydantic>=2.0
+
+# --- Configuration ---
+python-dotenv>=1.0
+
+# --- Web UI ---
+streamlit>=1.35
+pandas>=2.0
+
+# --- Report generation (DOCX export) ---
+python-docx>=1.1
+
+# NOTE: External binaries also required (not installable via pip):
+#   - Tesseract OCR  →  https://github.com/tesseract-ocr/tesseract
+#                       Must include Hebrew language data (heb)
+#   - Poppler        →  https://github.com/oschwartz10612/poppler-windows
+#                       Required by pdf2image for PDF→image conversion
