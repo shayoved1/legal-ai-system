@@ -1,0 +1,7 @@
+category,prompt_version,model_id,n,mean_final_score,min_final_score,max_final_score,hard_fails
+legal_content,v2,mock,3,87.0,85.0,91.0,0
+seo_content,v2,mock,3,80.0,80.0,80.0,0
+seo_content,v1,mock,3,73.0,73.0,73.0,0
+legal_content,v1,mock,3,71.0,71.0,71.0,0
+service_inquiry,v2,mock,3,70.3,63.0,74.0,0
+service_inquiry,v1,mock,3,59.7,54.0,71.0,0

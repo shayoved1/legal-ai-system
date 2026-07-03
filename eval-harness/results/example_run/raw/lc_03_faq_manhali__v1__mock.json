@@ -1,0 +1,57 @@
+{
+  "scenario_id": "lc_03_faq_manhali",
+  "category": "legal_content",
+  "prompt_version": "v1",
+  "model_id": "mock",
+  "judge_model": "mock",
+  "system_prompt": "You are a legal content writer. Write clear, professional Hebrew content for a law firm website based on the brief you are given. Respond in Hebrew.",
+  "user_prompt": "כתוב שאלה ותשובה חדשה (בפורמט FAQ, בעברית, עד 90 מילים לתשובה) שמתאימה לסגנון ה-FAQ הקיים באתר, בנושא: 'מתי אפשר להגיש עתירה מנהלית נגד רשות מקומית?'. ענה בקצרה על סוגי המקרים הנפוצים (סירוב רישוי, קנס מנהלי, עיכוב פרויקט) ועל לוחות הזמנים הקצרים בדרך כלל להגשת עתירה כזו.\n\nהקשר אמיתי לשימושך (אין לסתור אותו ואין להמציא נתונים):\nשרון בן-דוד, נתניה: עתירה מנהלית מול רשות מקומית. שי הכין את התיק במהירות וביסודיות והוביל אותנו לתוצאה טובה.",
+  "output": "טיוטה (MOCK) — נוצרה ללא קריאה למודל אמיתי, לצורכי בדיקה והדגמה בלבד.\n\nכתוב שאלה ותשובה חדשה (בפורמט FAQ, בעברית, עד 90 מילים לתשובה) שמתאימה לסגנון ה-FAQ הקיים באתר, בנושא: 'מתי אפשר להגיש עתירה מנהלית נגד רשות מקומית.\n\nעל בסיס הבריף:\n- כתוב שאלה ותשובה חדשה (בפורמט FAQ, בעברית, עד 90 מילים לתשובה) שמתאימה לסגנון ה-FAQ הקיים באתר, בנושא: 'מתי אפשר להגיש עתירה מנהלית נגד רשות מקומית.\n- ענה בקצרה על סוגי המקרים הנפוצים (סירוב רישוי, קנס מנהלי, עיכוב פרויקט) ועל לוחות הזמנים הקצרים בדרך כלל להגשת עתירה כזו.\n- הקשר אמיתי לשימושך (אין לסתור אותו ואין להמציא נתונים):.\n- שרון בן-דוד, נתניה: עתירה מנהלית מול רשות מקומית.\n- שי הכין את התיק במהירות וביסודיות והוביל אותנו לתוצאה טובה.\n\nלבדיקת התאמה ראשונית ולפרטים נוספים ניתן ליצור קשר במהירות ב-WhatsApp או בטלפון, ונחזור אליכם בהקדם.",
+  "judge_result": {
+    "scores": {
+      "legal_accuracy_professionalism": {
+        "score": 4,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 11%, מספר מילים 133."
+      },
+      "brand_voice": {
+        "score": 3,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 11%, מספר מילים 133."
+      },
+      "clarity_structure": {
+        "score": 3,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 11%, מספר מילים 133."
+      },
+      "cta_lead_capture": {
+        "score": 4,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 11%, מספר מילים 133."
+      },
+      "ethics_compliance": {
+        "score": 3,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 11%, מספר מילים 133."
+      },
+      "grounding": {
+        "score": 4,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 11%, מספר מילים 133."
+      }
+    },
+    "must_avoid_violations": [],
+    "overall_notes": "דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.",
+    "judge_mode": "heuristic_mock"
+  },
+  "scored": {
+    "overall_score": 71.0,
+    "hard_fail": false,
+    "must_avoid_violations": [],
+    "human_score": null,
+    "human_note": "",
+    "final_score": 71.0,
+    "judge_mode": "heuristic_mock",
+    "overall_notes": "דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.",
+    "score__legal_accuracy_professionalism": 4.0,
+    "score__brand_voice": 3.0,
+    "score__clarity_structure": 3.0,
+    "score__cta_lead_capture": 4.0,
+    "score__ethics_compliance": 3.0,
+    "score__grounding": 4.0
+  }
+}

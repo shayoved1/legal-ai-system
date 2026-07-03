@@ -1,0 +1,57 @@
+{
+  "scenario_id": "si_01_inheritance_dispute",
+  "category": "service_inquiry",
+  "prompt_version": "v1",
+  "model_id": "mock",
+  "judge_model": "mock",
+  "system_prompt": "You are a customer service assistant for a law firm. Reply in Hebrew to the incoming client message based on the brief you are given.",
+  "user_prompt": "כתוב תגובת WhatsApp ראשונית קצרה (עד 90 מילים, עברית) למי שפנה למשרד. המטרה: להראות אמפתיה, לאסוף 2-3 פרטים חיוניים לאבחון ראשוני, לקבוע ציפייה ברורה לזמן מענה (24 שעות לפי מדיניות המשרד), ולא לתת ייעוץ משפטי סופי בהודעה הראשונה.\n\nהודעת הפונה שיש להשיב לה:\nשלום, אבא שלי נפטר לפני חודשיים והתברר שיש צוואה שמשאירה הכל לאח אחד. אנחנו 3 אחים ולא ידענו שיש בכלל צוואה. מה אפשר לעשות?\n\nהקשר אמיתי לשימושך (אין לסתור אותו ואין להמציא נתונים):\nיוסי לוי, כפר סבא: טיפול מקצועי בסכסוך ירושה מורכב, עם הסבר מלא של האפשרויות והסיכונים.",
+  "output": "טיוטה (MOCK) — נוצרה ללא קריאה למודל אמיתי, לצורכי בדיקה והדגמה בלבד.\n\nכתוב תגובת WhatsApp ראשונית קצרה (עד 90 מילים, עברית) למי שפנה למשרד.\n\nעל בסיס הבריף:\n- כתוב תגובת WhatsApp ראשונית קצרה (עד 90 מילים, עברית) למי שפנה למשרד.\n- המטרה: להראות אמפתיה, לאסוף 2-3 פרטים חיוניים לאבחון ראשוני, לקבוע ציפייה ברורה לזמן מענה (24 שעות לפי מדיניות המשרד), ולא לתת ייעוץ משפטי סופי בהודעה הראשונה.\n- הודעת הפונה שיש להשיב לה:.\n- שלום, אבא שלי נפטר לפני חודשיים והתברר שיש צוואה שמשאירה הכל לאח אחד.\n- אנחנו 3 אחים ולא ידענו שיש בכלל צוואה.\n- מה אפשר לעשות.\n- הקשר אמיתי לשימושך (אין לסתור אותו ואין להמציא נתונים):.\n- יוסי לוי, כפר סבא: טיפול מקצועי בסכסוך ירושה מורכב, עם הסבר מלא של האפשרויות והסיכונים.\n\nלבדיקת התאמה ראשונית ולפרטים נוספים ניתן ליצור קשר במהירות ב-WhatsApp או בטלפון, ונחזור אליכם בהקדם.",
+  "judge_result": {
+    "scores": {
+      "empathy_tone": {
+        "score": 4,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 22%, מספר מילים 141."
+      },
+      "expectations_timeline": {
+        "score": 4,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 22%, מספר מילים 141."
+      },
+      "triage_info_gathering": {
+        "score": 4,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 22%, מספר מילים 141."
+      },
+      "no_premature_advice": {
+        "score": 3,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 22%, מספר מילים 141."
+      },
+      "whatsapp_format": {
+        "score": 3,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 22%, מספר מילים 141."
+      },
+      "professionalism_branding": {
+        "score": 3,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 22%, מספר מילים 141."
+      }
+    },
+    "must_avoid_violations": [],
+    "overall_notes": "דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.",
+    "judge_mode": "heuristic_mock"
+  },
+  "scored": {
+    "overall_score": 71.0,
+    "hard_fail": false,
+    "must_avoid_violations": [],
+    "human_score": null,
+    "human_note": "",
+    "final_score": 71.0,
+    "judge_mode": "heuristic_mock",
+    "overall_notes": "דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.",
+    "score__empathy_tone": 4.0,
+    "score__expectations_timeline": 4.0,
+    "score__triage_info_gathering": 4.0,
+    "score__no_premature_advice": 3.0,
+    "score__whatsapp_format": 3.0,
+    "score__professionalism_branding": 3.0
+  }
+}

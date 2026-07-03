@@ -1,0 +1,57 @@
+{
+  "scenario_id": "seo_03_meta_rewrite_pirikh",
+  "category": "seo_content",
+  "prompt_version": "v1",
+  "model_id": "mock",
+  "judge_model": "mock",
+  "system_prompt": "You are an SEO content writer. Write Hebrew SEO content for a law firm website based on the brief you are given. Respond in Hebrew.",
+  "user_prompt": "בהתבסס על התוכן האמיתי שסופק, כתוב 3 חלופות ל-meta title (עד 60 תווים כל אחת) ו-3 חלופות ל-meta description (עד 155 תווים כל אחת) לעמוד 'פירוק שיתוף', שמטרתן להעלות CTR ממנוע החיפוש מבלי להטעות. ציין לכל חלופה במשפט קצר למה היא עשויה לשפר CTR.\n\nהקשר אמיתי לשימושך (אין לסתור אותו ואין להמציא נתונים):\nעו״ד שי עובד ייצוג אסטרטגי בתיקים מורכבים. מקרקעין, פירוק שיתוף, ירושה, משפחה, ליטיגציה, משפט מנהלי וקניין רוחני.",
+  "output": "טיוטה (MOCK) — נוצרה ללא קריאה למודל אמיתי, לצורכי בדיקה והדגמה בלבד.\n\nבהתבסס על התוכן האמיתי שסופק, כתוב 3 חלופות ל-meta title (עד 60 תווים כל אחת) ו-3 חלופות ל-meta description (עד 155 תווים כל אחת) לעמוד 'פירוק שיתוף', שמטרתן להעלות CTR ממנוע החיפוש מבלי להטעות.\n\nעל בסיס הבריף:\n- בהתבסס על התוכן האמיתי שסופק, כתוב 3 חלופות ל-meta title (עד 60 תווים כל אחת) ו-3 חלופות ל-meta description (עד 155 תווים כל אחת) לעמוד 'פירוק שיתוף', שמטרתן להעלות CTR ממנוע החיפוש מבלי להטעות.\n- ציין לכל חלופה במשפט קצר למה היא עשויה לשפר CTR.\n- הקשר אמיתי לשימושך (אין לסתור אותו ואין להמציא נתונים):.\n- עו״ד שי עובד ייצוג אסטרטגי בתיקים מורכבים.\n- מקרקעין, פירוק שיתוף, ירושה, משפחה, ליטיגציה, משפט מנהלי וקניין רוחני.\n\nלבדיקת התאמה ראשונית ולפרטים נוספים ניתן ליצור קשר במהירות ב-WhatsApp או בטלפון, ונחזור אליכם בהקדם.",
+  "judge_result": {
+    "scores": {
+      "search_intent_match": {
+        "score": 4,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 22%, מספר מילים 139."
+      },
+      "seo_technical_limits": {
+        "score": 3,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 22%, מספר מילים 139."
+      },
+      "keyword_naturalness": {
+        "score": 4,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 22%, מספר מילים 139."
+      },
+      "eeat_trust": {
+        "score": 3,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 22%, מספר מילים 139."
+      },
+      "cta": {
+        "score": 4,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 22%, מספר מילים 139."
+      },
+      "writing_quality": {
+        "score": 4,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 100%, סמני איכות 22%, מספר מילים 139."
+      }
+    },
+    "must_avoid_violations": [],
+    "overall_notes": "דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.",
+    "judge_mode": "heuristic_mock"
+  },
+  "scored": {
+    "overall_score": 73.0,
+    "hard_fail": false,
+    "must_avoid_violations": [],
+    "human_score": null,
+    "human_note": "",
+    "final_score": 73.0,
+    "judge_mode": "heuristic_mock",
+    "overall_notes": "דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.",
+    "score__search_intent_match": 4.0,
+    "score__seo_technical_limits": 3.0,
+    "score__keyword_naturalness": 4.0,
+    "score__eeat_trust": 3.0,
+    "score__cta": 4.0,
+    "score__writing_quality": 4.0
+  }
+}
