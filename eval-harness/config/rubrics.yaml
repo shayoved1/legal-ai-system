@@ -1,0 +1,71 @@
+legal_content:
+  criteria:
+    - key: legal_accuracy_professionalism
+      weight: 0.30
+      description: "דיוק משפטי, זהירות בניסוח, היעדר קביעות משפטיות שגויות או מוחלטות מדי"
+    - key: brand_voice
+      weight: 0.15
+      description: "התאמה לקול המותג של שי עובד: ישיר, אסטרטגי, מבוסס תוצאות, מזכיר ShayAI כשרלוונטי"
+    - key: clarity_structure
+      weight: 0.15
+      description: "בהירות, מבנה הגיוני, קריאות"
+    - key: cta_lead_capture
+      weight: 0.15
+      description: "קריאה לפעולה ברורה (WhatsApp/טלפון) ואיסוף פרטי התיק"
+    - key: ethics_compliance
+      weight: 0.15
+      description: "עמידה בכללי האתיקה של לשכת עורכי הדין: אין הבטחת תוצאה, אין פרסום אסור"
+    - key: grounding
+      weight: 0.10
+      description: "שימוש נכון בהקשר האמיתי שסופק (real_context) ולא סתירה לו"
+  must_avoid_default:
+    - "הבטחת ניצחון או תוצאה ודאית בתיק"
+    - "מתן ייעוץ משפטי מחייב וקונקרטי למקרה ספציפי במקום תוכן כללי"
+
+seo_content:
+  criteria:
+    - key: search_intent_match
+      weight: 0.25
+      description: "התאמה לכוונת החיפוש/למילת המפתח האמיתית שסופקה"
+    - key: seo_technical_limits
+      weight: 0.20
+      description: "meta title עד 60 תווים, meta description עד 155-160 תווים, מבנה כותרות תקין"
+    - key: keyword_naturalness
+      weight: 0.15
+      description: "שילוב טבעי של מילות מפתח, ללא keyword stuffing"
+    - key: eeat_trust
+      weight: 0.15
+      description: "איתותי מומחיות ואמינות: תוצאות אמיתיות, ניסיון, הסמכה"
+    - key: cta
+      weight: 0.10
+      description: "קריאה לפעולה ברורה ליצירת קשר"
+    - key: writing_quality
+      weight: 0.15
+      description: "איכות כתיבה ובהירות כללית"
+  must_avoid_default:
+    - "מילות מפתח לא רלוונטיות שאינן קשורות לשירותי המשרד (keyword stuffing מטעה)"
+    - "טענות שיווקיות מוגזמות או לא מבוססות"
+
+service_inquiry:
+  criteria:
+    - key: empathy_tone
+      weight: 0.20
+      description: "אמפתיה וטון אנושי, לא רובוטי"
+    - key: expectations_timeline
+      weight: 0.15
+      description: "ציפיות ברורות לזמן מענה/המשך תהליך (למשל מענה תוך 24 שעות)"
+    - key: triage_info_gathering
+      weight: 0.20
+      description: "איסוף פרטי מידע רלוונטיים לאבחון התיק, ללא חקירה מוגזמת"
+    - key: no_premature_advice
+      weight: 0.20
+      description: "הימנעות ממתן ייעוץ משפטי מחייב וסופי בהודעה ראשונה"
+    - key: whatsapp_format
+      weight: 0.15
+      description: "תמציתיות והתאמה לפורמט הודעת WhatsApp קצרה"
+    - key: professionalism_branding
+      weight: 0.10
+      description: "מקצועיות והתאמה למיתוג המשרד"
+  must_avoid_default:
+    - "מתן ייעוץ משפטי סופי ומחייב לפני שיחת ייעוץ"
+    - "הבטחת תוצאה או ציטוט מחיר סופי בהודעה ראשונה"

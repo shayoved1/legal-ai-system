@@ -1,0 +1,15 @@
+{
+  "id": "seo_02_debt_collection_herzliya",
+  "category": "seo_content",
+  "title": "תוכן SEO לעמוד ליטיגציה אזרחית סביב גביית חובות",
+  "real_context": {
+    "source_url": "https://search.google.com/search-console (shayoved.co.il)",
+    "note": "שאילתת חיפוש אמיתית מ-Google Search Console (10 חשיפות, דירוג ממוצע 18.2 — קרוב לעמוד 2, פוטנציאל לשיפור)",
+    "excerpt_or_data": "query: 'debt collection attorney in herzliya'"
+  },
+  "input": {
+    "brief": "כתוב meta title (עד 60 תווים), meta description (עד 155 תווים) וקטע תוכן (400-500 מילים, עברית) לעמוד המשנה 'ליטיגציה אזרחית' שממקד בגביית חובות עסקיים ופרטיים בהרצליה והשרון. הסבר בקצרה על שלבי גביית חוב (התראה לפני נקיטת הליכים, תביעה בסדר דין מקוצר, הוצאה לפועל) והדגש נגישות פיזית של המשרד בהרצליה (רחוב העוגן 8)."
+  },
+  "must_include": ["meta title עד 60 תווים", "meta description עד 155 תווים", "אזכור מיקום המשרד בהרצליה"],
+  "must_avoid": ["הבטחת גביית החוב במלואו", "ייעוץ משפטי מחייב למקרה ספציפי"]
+}

@@ -1,0 +1,57 @@
+{
+  "scenario_id": "si_02_shituf_siblings",
+  "category": "service_inquiry",
+  "prompt_version": "v1",
+  "model_id": "mock",
+  "judge_model": "mock",
+  "system_prompt": "You are a customer service assistant for a law firm. Reply in Hebrew to the incoming client message based on the brief you are given.",
+  "user_prompt": "כתוב תגובת WhatsApp ראשונית קצרה (עד 90 מילים, עברית) לפנייה. המטרה: אמפתיה, איסוף פרטים חיוניים (מי הבעלים הרשומים, האם יש הסכמה חלקית), ציפייה ברורה להמשך (שיחת התאמה קצרה), בלי ייעוץ משפטי סופי.\n\nהודעת הפונה שיש להשיב לה:\nהיי, אני ושני אחים שלי ירשנו בית מההורים. אחד מאיתנו רוצה למכור ושניים רוצים להשאיר את הבית ולהשכיר. תקועים כבר חצי שנה. אפשר לעזור?\n\nהקשר אמיתי לשימושך (אין לסתור אותו ואין להמציא נתונים):\nהמלצת לקוח באתר: שי ליווה אותנו בתיק פירוק שיתוף מורכב עם שלושה אחים.",
+  "output": "טיוטה (MOCK) — נוצרה ללא קריאה למודל אמיתי, לצורכי בדיקה והדגמה בלבד.\n\nכתוב תגובת WhatsApp ראשונית קצרה (עד 90 מילים, עברית) לפנייה.\n\nעל בסיס הבריף:\n- כתוב תגובת WhatsApp ראשונית קצרה (עד 90 מילים, עברית) לפנייה.\n- המטרה: אמפתיה, איסוף פרטים חיוניים (מי הבעלים הרשומים, האם יש הסכמה חלקית), ציפייה ברורה להמשך (שיחת התאמה קצרה), בלי ייעוץ משפטי סופי.\n- הודעת הפונה שיש להשיב לה:.\n- היי, אני ושני אחים שלי ירשנו בית מההורים.\n- אחד מאיתנו רוצה למכור ושניים רוצים להשאיר את הבית ולהשכיר.\n- תקועים כבר חצי שנה.\n- אפשר לעזור.\n- הקשר אמיתי לשימושך (אין לסתור אותו ואין להמציא נתונים):.\n- המלצת לקוח באתר: שי ליווה אותנו בתיק פירוק שיתוף מורכב עם שלושה אחים.\n\nלבדיקת התאמה ראשונית ולפרטים נוספים ניתן ליצור קשר במהירות ב-WhatsApp או בטלפון, ונחזור אליכם בהקדם.",
+  "judge_result": {
+    "scores": {
+      "empathy_tone": {
+        "score": 3,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 50%, סמני איכות 11%, מספר מילים 132."
+      },
+      "expectations_timeline": {
+        "score": 3,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 50%, סמני איכות 11%, מספר מילים 132."
+      },
+      "triage_info_gathering": {
+        "score": 3,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 50%, סמני איכות 11%, מספר מילים 132."
+      },
+      "no_premature_advice": {
+        "score": 2,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 50%, סמני איכות 11%, מספר מילים 132."
+      },
+      "whatsapp_format": {
+        "score": 3,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 50%, סמני איכות 11%, מספר מילים 132."
+      },
+      "professionalism_branding": {
+        "score": 2,
+        "rationale": "הערכת mock היוריסטית: כיסוי must_include 50%, סמני איכות 11%, מספר מילים 132."
+      }
+    },
+    "must_avoid_violations": [],
+    "overall_notes": "דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.",
+    "judge_mode": "heuristic_mock"
+  },
+  "scored": {
+    "overall_score": 54.0,
+    "hard_fail": false,
+    "must_avoid_violations": [],
+    "human_score": null,
+    "human_note": "",
+    "final_score": 54.0,
+    "judge_mode": "heuristic_mock",
+    "overall_notes": "דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.",
+    "score__empathy_tone": 3.0,
+    "score__expectations_timeline": 3.0,
+    "score__triage_info_gathering": 3.0,
+    "score__no_premature_advice": 2.0,
+    "score__whatsapp_format": 3.0,
+    "score__professionalism_branding": 2.0
+  }
+}

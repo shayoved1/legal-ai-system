@@ -1,0 +1,27 @@
+models:
+  - id: perplexity-sonar-pro
+    provider: perplexity
+    model: sonar-pro
+    api_key_env: PERPLEXITY_API_KEY
+    base_url: https://api.perplexity.ai/chat/completions
+  - id: openai-gpt4o
+    provider: openai
+    model: gpt-4o          # update to your current preferred OpenAI model
+    api_key_env: OPENAI_API_KEY
+    base_url: https://api.openai.com/v1/chat/completions
+  - id: anthropic-claude-sonnet
+    provider: anthropic
+    model: claude-3-5-sonnet-20241022   # update to current Claude model
+    api_key_env: ANTHROPIC_API_KEY
+    base_url: https://api.anthropic.com/v1/messages
+  - id: gemini-pro
+    provider: gemini
+    model: gemini-1.5-pro   # update to current Gemini model
+    api_key_env: GOOGLE_API_KEY
+    base_url: https://generativelanguage.googleapis.com/v1beta/models
+  - id: mock
+    provider: mock
+    model: mock-echo
+    api_key_env: null
+
+default_judge_model: mock   # change to a real model id once API keys are configured

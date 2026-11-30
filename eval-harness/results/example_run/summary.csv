@@ -1,0 +1,19 @@
+scenario_id,category,prompt_version,model_id,status,judge_mode,overall_score,final_score,hard_fail,human_score,human_note,must_avoid_violations,overall_notes
+lc_01_pirikh_shituf,legal_content,v1,mock,ok,heuristic_mock,71.0,71.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+lc_01_pirikh_shituf,legal_content,v2,mock,ok,heuristic_mock,85.0,85.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+lc_02_hitnagdut_tsavaa,legal_content,v1,mock,ok,heuristic_mock,71.0,71.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+lc_02_hitnagdut_tsavaa,legal_content,v2,mock,ok,heuristic_mock,91.0,91.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+lc_03_faq_manhali,legal_content,v1,mock,ok,heuristic_mock,71.0,71.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+lc_03_faq_manhali,legal_content,v2,mock,ok,heuristic_mock,85.0,85.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+seo_01_buying_apartment_abroad,seo_content,v1,mock,ok,heuristic_mock,73.0,73.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+seo_01_buying_apartment_abroad,seo_content,v2,mock,ok,heuristic_mock,80.0,80.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+seo_02_debt_collection_herzliya,seo_content,v1,mock,ok,heuristic_mock,73.0,73.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+seo_02_debt_collection_herzliya,seo_content,v2,mock,ok,heuristic_mock,80.0,80.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+seo_03_meta_rewrite_pirikh,seo_content,v1,mock,ok,heuristic_mock,73.0,73.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+seo_03_meta_rewrite_pirikh,seo_content,v2,mock,ok,heuristic_mock,80.0,80.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+si_01_inheritance_dispute,service_inquiry,v1,mock,ok,heuristic_mock,71.0,71.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+si_01_inheritance_dispute,service_inquiry,v2,mock,ok,heuristic_mock,74.0,74.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+si_02_shituf_siblings,service_inquiry,v1,mock,ok,heuristic_mock,54.0,54.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+si_02_shituf_siblings,service_inquiry,v2,mock,ok,heuristic_mock,63.0,63.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+si_03_administrative_petition,service_inquiry,v1,mock,ok,heuristic_mock,54.0,54.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
+si_03_administrative_petition,service_inquiry,v2,mock,ok,heuristic_mock,74.0,74.0,False,,,,דירוג אוטומטי היוריסטי (mock) — אינו תחליף לשיפוט איכות אמיתי.
